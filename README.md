@@ -45,6 +45,7 @@ Anthropic-protocol-compatible API relay services accessible from China. **Listed
 - [AIGoCode](https://aigocode.com) — Integrated Claude Code / Codex / Gemini platform.
 - [DMXAPI](https://www.dmxapi.cn) — Multi-model relay with enterprise plans.
 - [hvoy.ai](https://hvoy.ai) — Public price-tracking and ranking dashboard for Claude API relay services.
+- [WeiPang](https://weipangai.com) — Sub2API-based relay with Anthropic-compatible `/v1/messages` (works with Claude Code) and OpenAI-compatible endpoints; CNY top-up via Alipay/WeChat; per-group rate multipliers published on a public model plaza page. Upstreams are third-party relays; some Claude groups are reverse-channel (labeled on the site). *(Disclosure: submitted by the operator.)*
 
 > Want to suggest one? See [Contributing](#contributing). Entries must include a public homepage and an active maintainer.
 
