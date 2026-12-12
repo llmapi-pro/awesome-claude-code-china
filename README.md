@@ -74,6 +74,7 @@ Open-source projects to run your own Claude-compatible relay.
 - [Claude API 国内使用全攻略 (SegmentFault)](https://segmentfault.com/a/1190000046913808) — Comprehensive Chinese-language API access tutorial.
 - [Running Claude Code from China (llmapi.pro/blog)](https://llmapi.pro/blog/claude-code-from-china-setup-guide) — Practical 2026 guide.
 - [Fix Claude Code 429 Rate Limit (llmapi.pro/blog)](https://llmapi.pro/blog/fix-claude-code-429-rate-limit-exceeded) — Rate-limit triage guide.
+- [Claude Code + Kunavo：基础 URL、令牌与固定模型](https://kunavo.com/zh/docs/integrations/claude-code) — Chinese guide to diagnosing 404s from a repeated /v1 path or a Sonnet alias pointing to an unavailable model.
 
 ## CLAUDE.md Templates
 
