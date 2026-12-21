@@ -74,6 +74,7 @@ Open-source projects to run your own Claude-compatible relay.
 - [Claude API 国内使用全攻略 (SegmentFault)](https://segmentfault.com/a/1190000046913808) — Comprehensive Chinese-language API access tutorial.
 - [Running Claude Code from China (llmapi.pro/blog)](https://llmapi.pro/blog/claude-code-from-china-setup-guide) — Practical 2026 guide.
 - [Fix Claude Code 429 Rate Limit (llmapi.pro/blog)](https://llmapi.pro/blog/fix-claude-code-429-rate-limit-exceeded) — Rate-limit triage guide.
+- [Claude Code 终端配置指南（Ace Data Cloud）](https://docs.acedata.cloud/zh-Hans/guides/claude-code/claude_code_terminal) — Chinese setup steps for configuring a third-party Messages endpoint, resolving a conflicting API key, and checking the first request.
 
 ## CLAUDE.md Templates
 
