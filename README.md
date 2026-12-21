@@ -57,6 +57,7 @@ Desktop and CLI tools that manage Claude Code configuration profiles, subscripti
 - [ding113/claude-code-hub](https://github.com/ding113/claude-code-hub) — Modern Claude Code & Codex API proxy with load balancing, user management, and usage stats.
 - [npow/claude-relay](https://github.com/npow/claude-relay) — Drop-in OpenAI/Anthropic API server routed through Claude Code itself.
 - [chadbyte/clay](https://github.com/chadbyte/claude-relay) — Turn Claude Code into a team workspace, single command across devices.
+- **[claude-code-relay-doctor](https://github.com/97wow/claude-code-relay-doctor)** — Zero-dependency Node.js 18+ CLI to diagnose `401`/`403`/`404`/`429`, proxy/TLS issues, and SSE streaming TTFT for Claude Code, Cline, Roo Code, and Codex CLI endpoints (中英双语文档).
 
 ## Self-Hosted Relay Tools
 
@@ -176,15 +177,6 @@ Engineering notes and postmortems from running the relay this list maintains alo
 - [The backend trap: when your customers don't pick you, your distributors do](https://github.com/llmapi-pro/journal/blob/main/articles/2026-04-25-the-backend-trap.md)
 
 <!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-<!-- recent-journal-posts-end -->
-
 ---
 
 > This list is independent and not affiliated with Anthropic. Claude Code is Anthropic's official tool; "Claude" and "Claude Code" are trademarks of Anthropic, PBC.
