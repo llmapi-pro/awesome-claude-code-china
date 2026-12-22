@@ -1,3 +1,4 @@
+
 # Awesome Claude Code · China [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of [Claude Code](https://docs.anthropic.com/claude/docs/claude-code) resources for developers in mainland China and Chinese-language users — tutorials, tools, integrations, mirror services, and CLAUDE.md templates.
@@ -45,6 +46,7 @@ Anthropic-protocol-compatible API relay services accessible from China. **Listed
 - [AIGoCode](https://aigocode.com) — Integrated Claude Code / Codex / Gemini platform.
 - [DMXAPI](https://www.dmxapi.cn) — Multi-model relay with enterprise plans.
 - [hvoy.ai](https://hvoy.ai) — Public price-tracking and ranking dashboard for Claude API relay services.
+- [雪绒驿站 (Xuerong Yizhan)](https://xuerongyizhan.cloud) — Multi-model API relay (Claude / GPT / Gemini / DeepSeek / MiniMax) with Anthropic- and OpenAI-compatible endpoints for Claude Code; metered billing at ¥1 = ¥1, ¥1 signup credit and ¥5 first-top-up bonus. *(Disclosure: submitted by the operator.)*
 
 > Want to suggest one? See [Contributing](#contributing). Entries must include a public homepage and an active maintainer.
 
