@@ -177,6 +177,7 @@ Engineering notes and postmortems from running the relay this list maintains alo
 - [The backend trap: when your customers don't pick you, your distributors do](https://github.com/llmapi-pro/journal/blob/main/articles/2026-04-25-the-backend-trap.md)
 
 <!-- recent-journal-posts-end -->
+<!-- recent-journal-posts-end -->
 ---
 
 > This list is independent and not affiliated with Anthropic. Claude Code is Anthropic's official tool; "Claude" and "Claude Code" are trademarks of Anthropic, PBC.
