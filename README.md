@@ -58,6 +58,7 @@ Desktop and CLI tools that manage Claude Code configuration profiles, subscripti
 - [npow/claude-relay](https://github.com/npow/claude-relay) — Drop-in OpenAI/Anthropic API server routed through Claude Code itself.
 - [chadbyte/clay](https://github.com/chadbyte/claude-relay) — Turn Claude Code into a team workspace, single command across devices.
 - **[claude-code-relay-doctor](https://github.com/97wow/claude-code-relay-doctor)** — Zero-dependency Node.js 18+ CLI to diagnose `401`/`403`/`404`/`429`, proxy/TLS issues, and SSE streaming TTFT for Claude Code, Cline, Roo Code, and Codex CLI endpoints (中英双语文档).
+- [kk43994/claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building.
 
 ## Self-Hosted Relay Tools
 
