@@ -45,6 +45,7 @@ Anthropic-protocol-compatible API relay services accessible from China. **Listed
 - [AIGoCode](https://aigocode.com) — Integrated Claude Code / Codex / Gemini platform.
 - [DMXAPI](https://www.dmxapi.cn) — Multi-model relay with enterprise plans.
 - [hvoy.ai](https://hvoy.ai) — Public price-tracking and ranking dashboard for Claude API relay services.
+- [I Code Easy (ICE)](https://icodeeasy.ai/) — Paid relay with [Chinese setup guides](https://icodeeasy.ai/docs/claude-code-models/) and [usage-based pricing in CNY](https://icodeeasy.ai/pricing/) for Claude endpoints that require the official Claude Code client. *(Disclosure: submitted by the I Code Easy team.)*
 
 > Want to suggest one? See [Contributing](#contributing). Entries must include a public homepage and an active maintainer.
 
