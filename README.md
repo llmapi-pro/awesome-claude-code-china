@@ -42,6 +42,7 @@ Anthropic-protocol-compatible API relay services accessible from China. **Listed
 
 - [llmapi.pro](https://llmapi.pro) — Anthropic-protocol-compatible relay with native Claude Code support, monthly subscription model, MiniMax M2.7 single-base routing, China direct access. Open-source companion repos at [github.com/llmapi-pro](https://github.com/llmapi-pro). *(Disclosure: maintained by this list's author.)*
 - [PackyCode](https://www.packyapi.com) — Multi-provider API relay focused on Claude Code.
+- [AI Code With](https://aicodewith.ai/zh) — Hosted pay-as-you-go API for Claude Code, Codex, OpenCode and Cursor; native Anthropic endpoint `https://api.aicodewith.ai` plus OpenAI-compatible `https://api.aicodewith.ai/v1`, prepaid credits valid for one year (no monthly plan), Chinese docs and [public pricing](https://aicodewith.ai/zh/pricing). *(Disclosure: submitted by the AI Code With team.)*
 - [AIGoCode](https://aigocode.com) — Integrated Claude Code / Codex / Gemini platform.
 - [DMXAPI](https://www.dmxapi.cn) — Multi-model relay with enterprise plans.
 - [hvoy.ai](https://hvoy.ai) — Public price-tracking and ranking dashboard for Claude API relay services.
