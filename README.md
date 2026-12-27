@@ -68,6 +68,7 @@ Open-source projects to run your own Claude-compatible relay.
 - [ding113/claude-code-hub](https://github.com/ding113/claude-code-hub) — Modern Claude Code & Codex API proxy with load balancing and usage stats.
 - [wakaka6/claude-code-relay](https://github.com/wakaka6/claude-code-relay) — Rust-implementation high-performance Claude Code relay.
 - [yushangxiao/claude2api](https://github.com/yushangxiao/claude2api) — Bridge Claude web service to API format.
+- [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway / token relay in Go (Kratos) and React, with OpenAI- and Anthropic-compatible endpoints, key-pool failover, rate limits, and prepaid usage billing.
 
 ## Chinese-Language Tutorials
 
