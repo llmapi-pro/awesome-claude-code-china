@@ -45,6 +45,7 @@ Anthropic-protocol-compatible API relay services accessible from China. **Listed
 - [AIGoCode](https://aigocode.com) — Integrated Claude Code / Codex / Gemini platform.
 - [DMXAPI](https://www.dmxapi.cn) — Multi-model relay with enterprise plans.
 - [hvoy.ai](https://hvoy.ai) — Public price-tracking and ranking dashboard for Claude API relay services.
+- [巴旦木AI中转](https://bdm.gpt.mk) — API relay with public pool-source tracing and hourly model-IQ monitoring that auto-removes degraded accounts; 385+ models via OpenAI/Anthropic/Gemini-compatible endpoints, Claude Max 0.80x. (Disclosure: submitted by the site operator.)
 
 > Want to suggest one? See [Contributing](#contributing). Entries must include a public homepage and an active maintainer.
 
