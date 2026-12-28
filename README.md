@@ -46,6 +46,8 @@ Anthropic-protocol-compatible API relay services accessible from China. **Listed
 - [DMXAPI](https://www.dmxapi.cn) — Multi-model relay with enterprise plans.
 - [hvoy.ai](https://hvoy.ai) — Public price-tracking and ranking dashboard for Claude API relay services.
 
+- [PiCode AI](https://picode.ai) — Multi-model API relay (Claude, GPT, Gemini, DeepSeek, Grok, Kimi) with Claude Code / Codex support; operator-submitted, no referral link. Docs: https://news.picode.ai
+
 > Want to suggest one? See [Contributing](#contributing). Entries must include a public homepage and an active maintainer.
 
 ## Provider Manager / Client Tools
